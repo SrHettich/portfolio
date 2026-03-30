@@ -5,6 +5,7 @@ const EstiloGlobal = createGlobalStyle`
   margin: 0;
   padding: 0;
   font-family: "Inter", sans-serif;
+  list-style: none;
 }
 
 body{
@@ -28,9 +29,5 @@ export const Container = styled.div`
   @media (max-width: 768px) {
     max-width: 85%;
     display: block;
-  }
-
-  img {
-    max-width: 100%;
   }
 `
