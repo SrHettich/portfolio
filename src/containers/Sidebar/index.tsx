@@ -1,10 +1,21 @@
+import Avatar from '../../components/Avatar'
+import Paragrafo from '../../components/Paragrafo'
 import Titulo from '../../components/Titulo'
-import { FotoUsuario } from './styles'
+import { BotaoTema, Descricao, SidebarContainer } from './styles'
 
 const Sidebar = () => (
   <aside>
-    <FotoUsuario src="https://github.com/srhettich.png" alt="" />
-    <Titulo fontSize={20}>Jean Eduardo</Titulo>
+    <SidebarContainer>
+      <Avatar />
+      <Titulo fontSize={20}>Jean Eduardo</Titulo>
+      <Paragrafo tipo="secundario" FontSize={16}>
+        @srhettich
+      </Paragrafo>
+      <Descricao tipo="principal" FontSize={12}>
+        Engenheiro Front-End
+      </Descricao>
+      <BotaoTema>Trocar tema</BotaoTema>
+    </SidebarContainer>
   </aside>
 )
 
